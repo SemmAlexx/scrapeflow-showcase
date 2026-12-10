@@ -1,0 +1,30 @@
+{
+  "start_url": "http://127.0.0.1:4751/page-1.html",
+  "item_selector": "article.product-card",
+  "fields": [
+    {
+      "name": "Title",
+      "selector": ".product-title",
+      "value_type": "text",
+      "attribute": null
+    },
+    {
+      "name": "Price",
+      "selector": ".price",
+      "value_type": "text",
+      "attribute": null
+    },
+    {
+      "name": "URL",
+      "selector": "a.product-link",
+      "value_type": "attribute",
+      "attribute": "href"
+    }
+  ],
+  "mode": "standard",
+  "max_pages": 2,
+  "next_page_selector": "a[rel='next']",
+  "timeout": 10,
+  "retries": 1,
+  "user_agent": "ScrapeFlow-Local-Showcase"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "Title": "Aster Desk Lamp",
+    "Price": "$24.00",
+    "URL": "http://127.0.0.1:4751/products/aster-desk-lamp"
+  },
+  {
+    "Title": "Cedar Notebook",
+    "Price": "$8.50",
+    "URL": "http://127.0.0.1:4751/products/cedar-notebook"
+  },
+  {
+    "Title": "Harbor Mug",
+    "Price": "$12.00",
+    "URL": "http://127.0.0.1:4751/products/harbor-mug"
+  },
+  {
+    "Title": "Pebble Tray",
+    "Price": "$16.00",
+    "URL": "http://127.0.0.1:4751/products/pebble-tray"
+  },
+  {
+    "Title": "Linen Pouch",
+    "Price": "$9.00",
+    "URL": "http://127.0.0.1:4751/products/linen-pouch"
+  },
+  {
+    "Title": "Oak Stand",
+    "Price": "$22.50",
+    "URL": "http://127.0.0.1:4751/products/oak-stand"
+  }
+]

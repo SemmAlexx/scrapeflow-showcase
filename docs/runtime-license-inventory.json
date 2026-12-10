@@ -1,0 +1,37 @@
+[
+  {
+    "name": "PySide6",
+    "version": "6.12.0",
+    "declared_license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+  },
+  {
+    "name": "httpx",
+    "version": "0.28.1",
+    "declared_license": "BSD-3-Clause"
+  },
+  {
+    "name": "beautifulsoup4",
+    "version": "4.15.0",
+    "declared_license": "MIT License"
+  },
+  {
+    "name": "lxml",
+    "version": "6.1.3",
+    "declared_license": "BSD-3-Clause"
+  },
+  {
+    "name": "pandas",
+    "version": "3.1.0",
+    "declared_license": "BSD-3-Clause"
+  },
+  {
+    "name": "openpyxl",
+    "version": "3.1.5",
+    "declared_license": "MIT"
+  },
+  {
+    "name": "playwright",
+    "version": "1.64.1",
+    "declared_license": "Apache-2.0"
+  }
+]
